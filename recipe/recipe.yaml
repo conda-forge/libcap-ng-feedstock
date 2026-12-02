@@ -1,5 +1,5 @@
 context:
-  version: "0.9.6"
+  version: "1.0"
 
 package:
   name: libcap-ng
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 399040138e0ca62fa2bcabd63da9af4431a246ef7a654561a0ca3cb00010a539
+  sha256: c6d1d1bff16023846300bf73b6b06339a1c0753a9c0557500bc3d71e7764f865
 
 build:
   number: 0
